@@ -45,11 +45,18 @@ Then, before any SQL:
 
 ## 4. Answer
 
-Figure first, the assumption made (definition, period, filter) in one line.
-Then cite what the figure rests on, as links the person can open:
+Once the figures are known, if available, call `myriade_show` once as the
+last tool for up to five alerts, terms, metrics, reports and checks.
+Use their exact search paths. Cite relevant alerts separately from checks
+and explain quality warnings even for certified definitions.
 
-- the saved query: `query_url` from the result, else `<instance>/query/<query_id>`;
-- the report or term used: `<instance>/reports/<id>`, or the path the tool printed.
+Write the full answer after the call. Give the figure first, then the
+definition, period and filters in one line. Keep it useful in text alone.
+Cite the saved query via `query_url` and each resolved object via its
+returned `url` when present. For a report use `/reports/<id>` only with
+a known instance URL and the full report id. Otherwise give the name
+or query id. A workspace path is not a browser URL. Never claim a card
+appeared or cite an unresolved path as a verified source.
 
 Name a Myriade object by its name in the app (the report « Point hebdo des
 ventes », the topic « Ventes magasins »), not by its table or uuid alone.
