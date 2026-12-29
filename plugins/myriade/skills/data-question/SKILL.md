@@ -41,6 +41,11 @@ Then, before any SQL:
   average or rank from rows marked `truncated`.
 - Check the period the table actually covers (`MIN`/`MAX` of its date) when a
   result is empty or looks low: a modelled table can lag behind its sources.
+- Check the alerts on both new and saved queries. Read the references with
+  `myriade_read`. If `matched_alert_count` exceeds the preview, say how many
+  were returned. With `alert_lookup_partial`, give only a lower bound and
+  mention the incomplete check even if the list is empty. With
+  `alert_lookup_failed`, the status is unknown.
 - Give each query a short `title`: it is saved in Myriade under that name.
 
 ## 4. Answer
